@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://c8d51ejtg435k"]
+
+[ext_resource type="Script" uid="uid://bw2jts2ujj2ik" path="res://scripts/PrzyciskPowrotDoMenu.gd" id="1_xwvat"]
+
+[node name="Control" type="Control" unique_id=1877814353]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1015195263]
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+color = Color(0.20392157, 0.3882353, 0.84705883, 1)
+
+[node name="Label" type="Label" parent="." unique_id=524187303]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 89.0
+offset_right = 1475.0
+offset_bottom = 350.0
+theme_override_colors/font_color = Color(0.47939014, 0, 0.05481539, 1)
+theme_override_colors/font_shadow_color = Color(11.082902, 0, 5.562451, 1)
+theme_override_font_sizes/font_size = 100
+text = "Porażka"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Powrot" type="Button" parent="." unique_id=1273536383]
+layout_mode = 0
+offset_left = 476.0
+offset_top = 512.0
+offset_right = 1126.0
+offset_bottom = 704.0
+theme_override_colors/font_color = Color(1.0299981e-05, 0.90414, 0.72929347, 1)
+theme_override_font_sizes/font_size = 80
+text = "Powrót do menu"
+script = ExtResource("1_xwvat")

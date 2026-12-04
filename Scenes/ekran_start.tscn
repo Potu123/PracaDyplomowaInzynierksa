@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bfit6oe1yby2q"]
+
+[ext_resource type="Script" uid="uid://d13wemxaf1ru4" path="res://scripts/PrzyciskStart.gd" id="1_51rut"]
+
+[node name="Control" type="Control" unique_id=1877814353]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1015195263]
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+color = Color(0.20392157, 0.3882353, 0.84705883, 1)
+
+[node name="Label" type="Label" parent="." unique_id=524187303]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 89.0
+offset_right = 1475.0
+offset_bottom = 350.0
+theme_override_colors/font_color = Color(0, 0.83137256, 0, 1)
+theme_override_colors/font_shadow_color = Color(2.4378831, 15.321844, 12.230323, 1)
+theme_override_font_sizes/font_size = 100
+text = "Witaj dzielny rekrucie"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="Button" parent="." unique_id=1027548777]
+layout_mode = 0
+offset_left = 541.0
+offset_top = 514.0
+offset_right = 1067.0
+offset_bottom = 705.0
+theme_override_colors/font_color = Color(0.3470387, 0.9999998, 0.8397928, 1)
+theme_override_font_sizes/font_size = 80
+text = "START
+"
+script = ExtResource("1_51rut")
+
+[connection signal="start_pressed" from="Start" to="Start" method="Obsluz_start_pressed"]

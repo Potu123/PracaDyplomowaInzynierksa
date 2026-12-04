@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b8kq6wdrhvkjo"]
+
+[ext_resource type="Script" uid="uid://bwgyj4lgqw3ya" path="res://scripts/wrog_1.gd" id="1_cpnwt"]
+[ext_resource type="Texture2D" uid="uid://wb5dh7n22aja" path="res://Assets/Wrog1.png" id="2_cpnwt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qt31m"]
+radius = 41.0
+
+[node name="Wrog1" type="CharacterBody2D" unique_id=1724517242]
+script = ExtResource("1_cpnwt")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=383620337]
+position = Vector2(1.166667, 1.0000005)
+scale = Vector2(1.7777778, 1.7777778)
+texture = ExtResource("2_cpnwt")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=817293205]
+shape = SubResource("CircleShape2D_qt31m")
+metadata/_edit_group_ = true

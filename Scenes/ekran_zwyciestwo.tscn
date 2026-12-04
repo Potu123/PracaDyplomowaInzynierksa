@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://nw7hyryl8sdq"]
+
+[ext_resource type="Script" uid="uid://bw2jts2ujj2ik" path="res://scripts/PrzyciskPowrotDoMenu.gd" id="1_4momf"]
+[ext_resource type="Script" uid="uid://c15qpgq4j466b" path="res://scripts/PunktyZwyciestwo.gd" id="2_0iuny"]
+
+[node name="Control" type="Control" unique_id=1877814353]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1015195263]
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+color = Color(0.20392157, 0.3882353, 0.84705883, 1)
+
+[node name="Label" type="Label" parent="." unique_id=524187303]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 89.0
+offset_right = 1475.0
+offset_bottom = 350.0
+theme_override_colors/font_color = Color(0.32981032, 1, 0.525247, 1)
+theme_override_colors/font_shadow_color = Color(11.082902, 0, 5.562451, 1)
+theme_override_font_sizes/font_size = 100
+text = "Zwycięstwo"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Powrot" type="Button" parent="." unique_id=1273536383]
+layout_mode = 0
+offset_left = 460.0
+offset_top = 469.0
+offset_right = 1110.0
+offset_bottom = 661.0
+theme_override_colors/font_color = Color(1.0299981e-05, 0.90414, 0.72929347, 1)
+theme_override_font_sizes/font_size = 80
+text = "Powrót do menu"
+script = ExtResource("1_4momf")
+
+[node name="Punkty" type="Label" parent="." unique_id=1499380644]
+layout_mode = 0
+offset_left = 413.0
+offset_top = 340.0
+offset_right = 1184.0
+offset_bottom = 436.0
+theme_override_colors/font_color = Color(0.56078434, 1, 0, 1)
+theme_override_font_sizes/font_size = 70
+text = "Zdobyte punkty: XX/XX"
+script = ExtResource("2_0iuny")

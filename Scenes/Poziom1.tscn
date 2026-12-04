@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bu8jdyc4aglc1"]
+
+[ext_resource type="PackedScene" uid="uid://bxsgt7tabghj6" path="res://Components/Gracz.tscn" id="1_h35pk"]
+[ext_resource type="Script" uid="uid://chiofwnl2n32n" path="res://scripts/ZarzadcaPoziomu.gd" id="3_43r2n"]
+[ext_resource type="Script" uid="uid://3ynwuhm3ghji" path="res://Scenes/TloGwiazdy.gd" id="3_p74dk"]
+[ext_resource type="PackedScene" uid="uid://dphmc821s85ua" path="res://Components/StatystykiGracza.tscn" id="3_y31q4"]
+
+[node name="Poziom1" type="Node2D" unique_id=1214165527]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=726099939]
+offset_right = 1600.0
+offset_bottom = 900.0
+color = Color(0, 0, 0, 1)
+
+[node name="TloGwiazdy" type="Node2D" parent="ColorRect" unique_id=652784728]
+script = ExtResource("3_p74dk")
+
+[node name="Gracz" parent="ColorRect" unique_id=1724517242 instance=ExtResource("1_h35pk")]
+position = Vector2(776, 764)
+
+[node name="StatystykiGracza" parent="ColorRect" unique_id=706499473 instance=ExtResource("3_y31q4")]
+z_index = 10
+layout_mode = 1
+
+[node name="ZarzadcaPoziomu" type="Control" parent="." unique_id=480728029 node_paths=PackedStringArray("kontenerWrogow")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_43r2n")
+kontenerWrogow = NodePath("../KontenerWrogow")
+
+[node name="KontenerWrogow" type="Node2D" parent="." unique_id=299467852]

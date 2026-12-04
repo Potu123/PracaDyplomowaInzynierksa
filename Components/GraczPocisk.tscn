@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b6w7tr5u3sybh"]
+
+[ext_resource type="Texture2D" uid="uid://l3e5i726y26u" path="res://Assets/GrczPocisk1.png" id="2_8b8fn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2k4m8"]
+size = Vector2(16, 26)
+
+[node name="Pocisk" type="Area2D" unique_id=1254335417]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=593834083]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_2k4m8")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="CollisionShape2D" unique_id=996004336]
+position = Vector2(-1.2499963, 0.663177)
+scale = Vector2(0.29079497, 0.25523022)
+texture = ExtResource("2_8b8fn")
+metadata/_edit_group_ = true

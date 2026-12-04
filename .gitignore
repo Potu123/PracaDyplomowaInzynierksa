@@ -1,0 +1,10 @@
+# Godot 4
+.godot/
+/android/
+*.translation
+*.exe
+*.pck
+*.zip
+Thumbs.db
+Desktop.ini
+dokument tekstowy/

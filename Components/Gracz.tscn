@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bxsgt7tabghj6"]
+
+[ext_resource type="Script" uid="uid://buhhdfti46xsw" path="res://scripts/Gracz.gd" id="1_sxl3e"]
+[ext_resource type="Texture2D" uid="uid://b3v0tmaf40ohh" path="res://Assets/Gracz.png" id="2_fec0a"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qt31m"]
+radius = 41.0
+
+[node name="Gracz" type="CharacterBody2D" unique_id=1724517242]
+script = ExtResource("1_sxl3e")
+metadata/_edit_group_ = true
+
+[node name="Gracz_sprite" type="Sprite2D" parent="." unique_id=383620337]
+texture = ExtResource("2_fec0a")
+metadata/_edit_group_ = true
+
+[node name="Gracz_shape" type="CollisionShape2D" parent="." unique_id=817293205]
+shape = SubResource("CircleShape2D_qt31m")
+metadata/_edit_group_ = true

@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cdhkg01toj3a0"]
+
+[ext_resource type="Script" uid="uid://b8tvopy1qetq2" path="res://scripts/wrog_3.gd" id="1_s2a5a"]
+[ext_resource type="Texture2D" uid="uid://dh6dgbai7ojt0" path="res://Assets/Wrog3.png" id="2_s2a5a"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qt31m"]
+radius = 41.0
+
+[sub_resource type="Curve2D" id="Curve2D_muszka"]
+_data = {
+"points": PackedVector2Array(0, 32, 0, -32, 380, 0, 38, 12, -45, 0, 330, -72, 45, -10, -35, 0, 120, -34, 35, 0, -35, 0, 0, -56, 35, 0, -45, -10, -120, -34, 45, 0, -38, 12, -330, -72, 0, -32, 0, 32, -380, 0, -38, -12, 45, 0, -330, 72, -45, 10, 35, 0, -120, 34, -35, 0, 35, 0, 0, 56, -35, 0, 45, 10, 120, 34, -45, 0, 38, -12, 330, 72, 0, 32, 0, -32, 380, 0)
+}
+point_count = 13
+
+[node name="Wrog3" type="CharacterBody2D" unique_id=1724517242]
+script = ExtResource("1_s2a5a")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=383620337]
+position = Vector2(-1.0000002, 5.424045)
+scale = Vector2(1.1724137, 1.1724132)
+texture = ExtResource("2_s2a5a")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=817293205]
+shape = SubResource("CircleShape2D_qt31m")
+metadata/_edit_group_ = true
+
+[node name="Path2D" type="Path2D" parent="." unique_id=1637712976]
+curve = SubResource("Curve2D_muszka")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1068631633]
+position = Vector2(380, 0)
+rotates = false
